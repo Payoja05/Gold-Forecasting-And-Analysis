@@ -45,4 +45,4 @@ The model was trained on historical gold price data and demonstrates reliable pe
 ## ▶️ How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/gold-price-forecasting.git
+   git clone https://github.com/Payoja05/gold-price-forecasting.git
